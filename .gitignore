@@ -1,0 +1,18 @@
+# Environments
+venv/
+env/
+.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Project specific ignores
+backend/uploads/
+uploaded files/
+data/output/
+
+# OS files
+.DS_Store
+Thumbs.db

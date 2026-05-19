@@ -1,0 +1,15 @@
+flask
+flask-cors
+werkzeug
+pymupdf
+pdfplumber
+paddleocr
+paddlepaddle
+transformers
+torch
+python-docx
+langchain
+langchain-community
+chromadb
+sentence-transformers
+pillow
